@@ -86,4 +86,4 @@ gem "docx", "~> 0.7.0"
 
 gem "pdf-reader", "~> 2.10"
 
-gem "rubocop", "~> 1.81", group: :development
+gem "rubocop", "~> 1.82", group: :development
